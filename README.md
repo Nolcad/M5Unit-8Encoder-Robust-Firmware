@@ -10,7 +10,7 @@ Based on M5Stack's official firmware:
 the application sources and replaces the build system; CMSIS + HAL + startup come
 from PlatformIO's `stm32cube` framework package.
 
-- Product / docs: <https://docs.m5stack.com/en/unit/UNIT%208Encoder>
+- Product / docs: <https://docs.m5stack.com/en/unit/8Encoder>
 - Original I2C protocol (PDF): <https://github.com/m5stack/M5Unit-8Encoder/blob/main/docs/8Encoder_I2C_Protocol.pdf>
 - Host library (Arduino): <https://github.com/m5stack/M5Unit-8Encoder>
 
