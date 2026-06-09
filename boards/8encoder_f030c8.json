@@ -1,0 +1,27 @@
+{
+  "build": {
+    "core": "stm32",
+    "cpu": "cortex-m0",
+    "extra_flags": "-DSTM32F0 -DSTM32F030x8",
+    "f_cpu": "48000000L",
+    "mcu": "stm32f030c8t6",
+    "product_line": "STM32F030x8"
+  },
+  "debug": {
+    "default_tools": ["stlink"],
+    "jlink_device": "STM32F030C8",
+    "onboard_tools": ["stlink"],
+    "openocd_target": "stm32f0x",
+    "svd_path": "STM32F0x0.svd"
+  },
+  "frameworks": ["stm32cube", "cmsis", "spl", "libopencm3"],
+  "name": "M5 Unit 8Encoder (STM32F030C8T6)",
+  "upload": {
+    "maximum_ram_size": 8192,
+    "maximum_size": 64512,
+    "protocol": "stlink",
+    "protocols": ["stlink", "jlink", "cmsis-dap", "blackmagic", "serial"]
+  },
+  "url": "https://docs.m5stack.com/en/unit/8Encoder",
+  "vendor": "M5Stack"
+}
